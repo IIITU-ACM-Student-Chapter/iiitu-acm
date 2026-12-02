@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      var savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch (e) {}
+  </script>
+  <title>IIITU ACM Student Chapter</title>
+  <meta name="description" content="IIITU ACM Student Chapter — Fostering computing community and technological growth.">
+  <link rel="icon" type="image/jpeg" href="./iiitu-acm.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap">
+  <link rel="preload" as="image" href="./assets/hero.webp" fetchpriority="high">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="glass-nav">
+    <nav class="nav-inner" aria-label="Primary">
+      <a class="brand" href="./">
+        <img
+          src="./iiitu-acm.jpeg"
+          alt="IIITU ACM"
+          width="28"
+          height="28"
+          class="brand-logo"
+        >
+        <span class="brand-name">IIITU ACM</span>
+        <span class="brand-sub">Student Chapter</span>
+      </a>
+
+      <div class="nav-actions">
+        <span class="coming-soon-pill" role="status">
+          Coming Soon
+        </span>
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Toggle color theme"
+        >
+          <svg class="theme-icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg class="theme-icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <span class="sr-only label-moon">Switch to dark theme</span>
+          <span class="sr-only label-sun">Switch to light theme</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="IIITU ACM Student Chapter">
+      <img
+        id="hero-image"
+        src="./assets/hero.webp"
+        alt="Welcome to IIIT Una ACM Student Chapter"
+        width="6192"
+        height="4128"
+        fetchpriority="high"
+        decoding="async"
+        class="hero-image"
+      >
+      <div class="hero-scrim-bottom" aria-hidden="true"></div>
+      <div class="hero-scrim-side" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <h1 class="hero-title">Welcome to IIIT Una ACM Student Chapter</h1>
+        <p class="hero-subtitle">Fostering computing community and technological growth.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
